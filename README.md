@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:a78bfa&height=230&section=header&text=JEYAMURUGAN%20V&fontSize=46&fontColor=f5f3ff&animation=fadeIn&fontAlignY=36&desc=B.E.%20CSE%20Student%20%7C%20Java%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:a78bfa&height=230&section=header&text=JEYAMURUGAN%20V&fontSize=46&fontColor=f5f3ff&animation=fadeIn&fontAlignY=36&desc=B.E.%20CSE%20Student%20%7C%20Java%20Developer%20%7C%20Full%20Stack%20Builder&descAlignY=58&descSize=18" width="100%" alt="Header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=820&lines=Final-Year+B.E.+Computer+Science+Engineering+Student;Java+Developer+%26+Full+Stack+Web+Application+Builder;Building+Secure+Web+Apps+with+Supabase%2C+PostgreSQL+%26+Vercel;Exploring+Spring+Boot%2C+React.js+%26+Applied+NLP+Systems" alt="Typing animation" />
 
